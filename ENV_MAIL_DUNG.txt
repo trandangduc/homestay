@@ -1,0 +1,21 @@
+# ✅ CẤU HÌNH MAIL ĐÚNG - Chỉ giữ phần này:
+
+MAIL_MAILER=smtp
+MAIL_HOST=smtp.gmail.com
+MAIL_PORT=587
+MAIL_USERNAME=kienpro0987@gmail.com
+MAIL_PASSWORD=jlda nxul jvsz fjte
+MAIL_ENCRYPTION=tls
+MAIL_FROM_ADDRESS=kienpro0987@gmail.com
+MAIL_FROM_NAME="${APP_NAME}"
+
+# ❌ XÓA PHẦN NÀY (cấu hình cũ sai):
+# MAIL_MAILER=smtp
+# MAIL_SCHEME=null
+# MAIL_HOST=127.0.0.1
+# MAIL_PORT=2525
+# MAIL_USERNAME=null
+# MAIL_PASSWORD=null
+# MAIL_FROM_ADDRESS="hello@example.com"
+# MAIL_FROM_NAME="${APP_NAME}"
+
